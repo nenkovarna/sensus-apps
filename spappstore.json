@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "nenkovarna",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000A6",
+      "name": "DPF монитор",
+      "version": "0.2.0",
+      "versionCode": 2,
+      "summary": "Сажди и регенерация на DPF, прочетени през VBridge. Само чете.",
+      "author": "nenkovarna",
+      "url": "packages/0x000000A6-0.2.0.zip",
+      "size": 67394,
+      "sha256": "27bdecb8a32e1deef501c8893217b18add6aa1d2d43a31c32eada5f20d8e954f"
+    }
+  ]
+}
